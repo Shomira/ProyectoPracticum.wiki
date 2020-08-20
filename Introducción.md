@@ -11,4 +11,11 @@ Respecto de **Programación Avanzada** el uso de herramientas que permitan el pr
 - Uso de la herramienta MySQL para hacer la transformación adecuada de los modelos ya mencionados y aprendizaje está herramienta que permite manejar una base de datos.
 - Visualización de resultados  del EDA​
 - Interpretación en lenguaje Natural de los resultados​
-- Integración de conocimientos de BD y Programación Avanzada
+- Integración de conocimientos de BD y Programación Avanzada  
+# Conclusiones
+
+- El uso de notebooks para presentación  de resultados es viable para estos análisis ya que nos permite de manera dinámica presentar visualizaciones gráficas​
+
+- Los resultados obtenidos nos sirven solo como  referencia para el primer trimestre del año en curso​
+
+- Investigar  nuevas técnicas de análisis para obtener resultados ante pandemias o catástrofes en la sociedad
