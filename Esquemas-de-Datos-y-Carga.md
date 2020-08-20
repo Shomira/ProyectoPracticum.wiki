@@ -1,4 +1,4 @@
-# DATOS NUMÉRICOS  
+# Creación del Esquema de Datos y Carga de Datos 
 A continuación se explicará a detalle cada uno de los bloques de código utilizados para realiza el Análisis Exploratorio de Datos realizado en "DataBriks", y como pre-requisito se necesita haber subido los archivos CSV con los datos (Serán presentados en el mismo orden que en el código)
 
 Respecto a los archivos CSV, el general fue provisto por el docente, extraído de [INEC](https://www.ecuadorencifras.gob.ec/institucional/home/); el de provincias fue extraído de  [Provincias](http://www.ecuadorlegalonline.com/consultas/registro-civil/codigos-provincia-cedula-identidad/); y el de cantones de [Cantones](https://www.sri.gob.ec/DocumentosAlfrescoPortlet/descargar/a7ce61fa-d8e6-4b77-8999-b99b617780a2/Anexos+y+Tablas+para+entrega+Catastros+GADS.xlsx)
