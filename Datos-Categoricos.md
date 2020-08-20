@@ -15,5 +15,3 @@ Tomando como referencia únicamente aquellos encuestados con un nivel de instruc
 Tomando en cuenta únicamente aquellos datos con el género Hombre, podemos observar que la mayor cantidad de estos se encuentran en el estado civil de Casados, y de estos, la mayoría se encuentra en el Sector Formal, lo cual era de esperar, pues su estado civil implica mayores responsabilidades y la búsqueda de ingresos fijos. Por el contrario, en los Solteros prima el Sector Informal, pues no demandan las responsabilidades de aquellos que componen un núcleo familiar
 
 ![Hombres en cada estado civil según su setorización](https://github.com/Shomira/ProyectoPracticum/blob/master/img/Imagen4.png?raw=true)
-
-# DATOS NUMÉRICOS
