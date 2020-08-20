@@ -5,3 +5,6 @@ Adentrándonos en el curso de Bases de Datos  se procede a realizar un modelo co
 - Identificar y obtener datos complementarios como: catálogo de cantones, catálogo de provincias, etc.  
 - Modelo E/R y Modelo Relacional.  
 - Uso de la herramienta MySQL para hacer la transformación adecuada de los modelos ya mencionados y aprendizaje está herramienta que permite manejar una base de datos.
+- Visualización de resultados  del EDA​
+- Interpretación en lenguaje Natural de los resultados​
+- Integración de conocimientos de BD y Programación Avanzada
