@@ -5,7 +5,7 @@
 
 
 ### INGENIERÍA EN CIENCIAS DE LA COMPUTACIÓN
-### Programación Avanzada
+### Practicum 1.2
 ### Integrantes:  
 **David Alvarez**  
 **Leonardo Aguilar**  
