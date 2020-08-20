@@ -1,4 +1,4 @@
-# Datos Numéricos 
+# DATOS NUMÉRICOS 
 
 ## Distribución del ingreso laboral promedio según las edades​
 Aquí podemos observar que, desde aproximadamente los 30 años, mientras mas jóvenes fueron los encuestados, tienden a tener un salario menor. A partir de esta edad además, hasta aproximadamente los 60 años, es cuando se registran los promedios salariales más altos, para después volverse nuevamente muy bajos, pero fluctuando mucho, indicando que luego de la tercera edad, los ingresos no poseen tendencias que sean fácilmente determinables.
